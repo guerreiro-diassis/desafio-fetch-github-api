@@ -41,7 +41,7 @@ Neste desafio devemos adicionar algumas funcionalidades de um código já existe
 
 Me ajudou a entender um pouco mais sobre objetos e métodos, diferenciando melhor estes conteúdos. Além de que aos poucos o JavaScript vai se tornando menos confuso.
 
-A parte que trabalhei muito neste código foram as seguintes:
+As partes que trabalhei muito neste código foram as seguintes:
 
 ```JavaScript
 const user = {
